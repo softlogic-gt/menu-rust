@@ -1,0 +1,33 @@
+{
+    "case": "names-has-children-without-children",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "name": "Lonely",
+                "route": "lonely.index",
+                "icon": null,
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "Parent",
+                "route": "parent.index",
+                "icon": null,
+                "parent_route": null,
+                "has_children": false
+            },
+            {
+                "name": "Child",
+                "route": "child.index",
+                "icon": null,
+                "parent_route": "parent.index",
+                "has_children": false
+            }
+        ],
+        "selected": "child.index",
+        "html": "<li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2 collapsed\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-1\" aria-controls=\"csgt-menu-branch-1\" aria-expanded=\"false\"><span>Lonely</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-1\" class=\"nav flex-column flex-nowrap collapse ms-3 ps-2 border-start\" data-bs-parent=\"[data-csgt-sidebar-menu]\"></ul></li><li class=\"nav-item\"><a href=\"http://localhost/parent\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>Parent</span></a></li>"
+    }
+}

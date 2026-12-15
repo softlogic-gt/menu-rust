@@ -1,0 +1,33 @@
+{
+    "case": "ids-flat-no-active",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "id": 1,
+                "parent_id": 0,
+                "name": "Home",
+                "route": "index.index",
+                "icon": "fas fa-home"
+            },
+            {
+                "id": 2,
+                "parent_id": 0,
+                "name": "Users",
+                "route": "users.index",
+                "icon": "fa fa-users"
+            },
+            {
+                "id": 3,
+                "parent_id": 0,
+                "name": "Roles",
+                "route": "roles.index",
+                "icon": "fa fa-lock"
+            }
+        ],
+        "selected": "other.index",
+        "html": "<li class=\"nav-item\"><a href=\"http://localhost/home\" class=\"nav-link d-flex align-items-baseline gap-2\"><i class=\"nav-icon fas fa-home\"></i><span>Home</span></a></li><li class=\"nav-item\"><a href=\"http://localhost/users\" class=\"nav-link d-flex align-items-baseline gap-2\"><i class=\"nav-icon fa fa-users\"></i><span>Users</span></a></li><li class=\"nav-item\"><a href=\"http://localhost/roles\" class=\"nav-link d-flex align-items-baseline gap-2\"><i class=\"nav-icon fa fa-lock\"></i><span>Roles</span></a></li>"
+    }
+}

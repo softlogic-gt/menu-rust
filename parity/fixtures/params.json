@@ -1,0 +1,33 @@
+{
+    "case": "params",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "id": 1,
+                "parent_id": 0,
+                "name": "Me",
+                "route": "users.show",
+                "icon": null,
+                "params": {
+                    "id": "5"
+                }
+            },
+            {
+                "id": 2,
+                "parent_id": 0,
+                "name": "Admin role",
+                "route": "roles.edit",
+                "icon": null,
+                "params": {
+                    "role": "admin",
+                    "tab": "perms"
+                }
+            }
+        ],
+        "selected": "users.show",
+        "html": "<li class=\"nav-item\"><a href=\"http://localhost/users/5\" class=\"nav-link d-flex align-items-baseline gap-2 active\" aria-current=\"page\"><span>Me</span></a></li><li class=\"nav-item\"><a href=\"http://localhost/roles/admin/edit?tab=perms\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>Admin role</span></a></li>"
+    }
+}

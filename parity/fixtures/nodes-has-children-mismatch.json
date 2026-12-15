@@ -1,0 +1,56 @@
+{
+    "case": "nodes-has-children-mismatch",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "name": "Lonely",
+                "route": "lonely.index",
+                "icon": null,
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "Parent",
+                "route": "parent.index",
+                "icon": "",
+                "parent_route": null,
+                "has_children": false
+            },
+            {
+                "name": "Child",
+                "route": "child.index",
+                "icon": null,
+                "parent_route": "parent.index",
+                "has_children": false
+            }
+        ],
+        "selected": "parent.index",
+        "nodes": [
+            {
+                "label": "Lonely",
+                "icon": "",
+                "url": null,
+                "active": false,
+                "children": []
+            },
+            {
+                "label": "Parent",
+                "icon": "",
+                "url": "http://localhost/parent",
+                "active": true,
+                "children": [
+                    {
+                        "label": "Child",
+                        "icon": "",
+                        "url": "http://localhost/child",
+                        "active": false,
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+}

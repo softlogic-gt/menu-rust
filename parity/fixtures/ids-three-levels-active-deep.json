@@ -1,0 +1,68 @@
+{
+    "case": "ids-three-levels-active-deep",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "id": 1,
+                "parent_id": 0,
+                "name": "A",
+                "route": null,
+                "icon": "fa fa-a"
+            },
+            {
+                "id": 2,
+                "parent_id": 1,
+                "name": "A1",
+                "route": null,
+                "icon": "fa fa-a1"
+            },
+            {
+                "id": 3,
+                "parent_id": 2,
+                "name": "A1a",
+                "route": "a1a.index",
+                "icon": null
+            },
+            {
+                "id": 4,
+                "parent_id": 2,
+                "name": "A1b",
+                "route": "a1b.index",
+                "icon": null
+            },
+            {
+                "id": 5,
+                "parent_id": 1,
+                "name": "A2",
+                "route": "a2.index",
+                "icon": null
+            },
+            {
+                "id": 6,
+                "parent_id": 0,
+                "name": "B",
+                "route": null,
+                "icon": "fa fa-b"
+            },
+            {
+                "id": 7,
+                "parent_id": 6,
+                "name": "B1",
+                "route": "b1.index",
+                "icon": null
+            },
+            {
+                "id": 8,
+                "parent_id": 0,
+                "name": "C",
+                "route": "c.index",
+                "icon": null
+            }
+        ],
+        "selected": "a1a.index",
+        "html": "<li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-1\" aria-controls=\"csgt-menu-branch-1\" aria-expanded=\"true\"><i class=\"nav-icon fa fa-a\"></i><span>A</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-1\" class=\"nav flex-column flex-nowrap collapse show ms-3 ps-2 border-start\" data-bs-parent=\"[data-csgt-sidebar-menu]\"><li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-2\" aria-controls=\"csgt-menu-branch-2\" aria-expanded=\"true\"><i class=\"nav-icon fa fa-a1\"></i><span>A1</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-2\" class=\"nav flex-column flex-nowrap collapse show ms-3 ps-2 border-start\" data-bs-parent=\"#csgt-menu-branch-1\"><li class=\"nav-item\"><a href=\"http://localhost/a1a\" class=\"nav-link d-flex align-items-baseline gap-2 active\" aria-current=\"page\"><span>A1a</span></a></li><li class=\"nav-item\"><a href=\"http://localhost/a1b\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>A1b</span></a></li></ul></li><li class=\"nav-item\"><a href=\"http://localhost/a2\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>A2</span></a></li></ul></li><li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2 collapsed\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-3\" aria-controls=\"csgt-menu-branch-3\" aria-expanded=\"false\"><i class=\"nav-icon fa fa-b\"></i><span>B</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-3\" class=\"nav flex-column flex-nowrap collapse ms-3 ps-2 border-start\" data-bs-parent=\"[data-csgt-sidebar-menu]\"><li class=\"nav-item\"><a href=\"http://localhost/b1\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>B1</span></a></li></ul></li><li class=\"nav-item\"><a href=\"http://localhost/c\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>C</span></a></li>"
+    }
+}

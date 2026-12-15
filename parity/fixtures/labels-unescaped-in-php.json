@@ -1,0 +1,19 @@
+{
+    "case": "labels-unescaped-in-php",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "id": 1,
+                "parent_id": 0,
+                "name": "Q&A <b>\"tools\"</b> it's",
+                "route": "tools.index",
+                "icon": "fa\" onclick=\"x"
+            }
+        ],
+        "selected": "none",
+        "html": "<li class=\"nav-item\"><a href=\"http://localhost/tools\" class=\"nav-link d-flex align-items-baseline gap-2\"><i class=\"nav-icon fa\" onclick=\"x\"></i><span>Q&A <b>\"tools\"</b> it's</span></a></li>"
+    }
+}

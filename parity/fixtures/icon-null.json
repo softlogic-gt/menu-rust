@@ -1,0 +1,33 @@
+{
+    "case": "icon-null",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "id": 1,
+                "parent_id": 0,
+                "name": "Home",
+                "route": "index.index",
+                "icon": null
+            },
+            {
+                "id": 2,
+                "parent_id": 0,
+                "name": "Catalogs",
+                "route": null,
+                "icon": null
+            },
+            {
+                "id": 3,
+                "parent_id": 2,
+                "name": "Users",
+                "route": "users.index",
+                "icon": null
+            }
+        ],
+        "selected": "index.index",
+        "html": "<li class=\"nav-item\"><a href=\"http://localhost/home\" class=\"nav-link d-flex align-items-baseline gap-2 active\" aria-current=\"page\"><span>Home</span></a></li><li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2 collapsed\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-1\" aria-controls=\"csgt-menu-branch-1\" aria-expanded=\"false\"><span>Catalogs</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-1\" class=\"nav flex-column flex-nowrap collapse ms-3 ps-2 border-start\" data-bs-parent=\"[data-csgt-sidebar-menu]\"><li class=\"nav-item\"><a href=\"http://localhost/users\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>Users</span></a></li></ul></li>"
+    }
+}

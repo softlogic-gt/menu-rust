@@ -1,0 +1,54 @@
+{
+    "case": "names-nested-active",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "name": "Home",
+                "route": "index.index",
+                "icon": "fas fa-home",
+                "parent_route": null,
+                "has_children": false
+            },
+            {
+                "name": "Catalogs",
+                "route": "catalogs",
+                "icon": "fa fa-book",
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "Users",
+                "route": "catalogs.users.index",
+                "icon": "fa fa-users",
+                "parent_route": "catalogs",
+                "has_children": false
+            },
+            {
+                "name": "Roles",
+                "route": "catalogs.roles.index",
+                "icon": null,
+                "parent_route": "catalogs",
+                "has_children": false
+            },
+            {
+                "name": "Reports",
+                "route": "reports",
+                "icon": "fa fa-chart",
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "Sales",
+                "route": "reports.sales.index",
+                "icon": null,
+                "parent_route": "reports",
+                "has_children": false
+            }
+        ],
+        "selected": "catalogs.roles.index",
+        "html": "<li class=\"nav-item\"><a href=\"http://localhost/home\" class=\"nav-link d-flex align-items-baseline gap-2\"><i class=\"nav-icon fas fa-home\"></i><span>Home</span></a></li><li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-1\" aria-controls=\"csgt-menu-branch-1\" aria-expanded=\"true\"><i class=\"nav-icon fa fa-book\"></i><span>Catalogs</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-1\" class=\"nav flex-column flex-nowrap collapse show ms-3 ps-2 border-start\" data-bs-parent=\"[data-csgt-sidebar-menu]\"><li class=\"nav-item\"><a href=\"http://localhost/catalogs/users\" class=\"nav-link d-flex align-items-baseline gap-2\"><i class=\"nav-icon fa fa-users\"></i><span>Users</span></a></li><li class=\"nav-item\"><a href=\"http://localhost/catalogs/roles\" class=\"nav-link d-flex align-items-baseline gap-2 active\" aria-current=\"page\"><span>Roles</span></a></li></ul></li><li class=\"nav-item\"><button type=\"button\" class=\"nav-link w-100 text-start d-flex align-items-baseline gap-2 collapsed\" data-bs-toggle=\"collapse\" data-bs-target=\"#csgt-menu-branch-2\" aria-controls=\"csgt-menu-branch-2\" aria-expanded=\"false\"><i class=\"nav-icon fa fa-chart\"></i><span>Reports</span><span class=\"dropdown-toggle ms-auto\" aria-hidden=\"true\"></span></button><ul id=\"csgt-menu-branch-2\" class=\"nav flex-column flex-nowrap collapse ms-3 ps-2 border-start\" data-bs-parent=\"[data-csgt-sidebar-menu]\"><li class=\"nav-item\"><a href=\"http://localhost/reports/sales\" class=\"nav-link d-flex align-items-baseline gap-2\"><span>Sales</span></a></li></ul></li>"
+    }
+}

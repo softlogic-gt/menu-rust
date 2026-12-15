@@ -1,0 +1,100 @@
+{
+    "case": "nodes-three-levels-active-deep",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "name": "A",
+                "route": "a",
+                "icon": "fa fa-a",
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "A1",
+                "route": "a1",
+                "icon": null,
+                "parent_route": "a",
+                "has_children": true
+            },
+            {
+                "name": "A1a",
+                "route": "a1a.index",
+                "icon": null,
+                "parent_route": "a1",
+                "has_children": false
+            },
+            {
+                "name": "A1b",
+                "route": "a1b.index",
+                "icon": null,
+                "parent_route": "a1",
+                "has_children": false
+            },
+            {
+                "name": "B",
+                "route": "b",
+                "icon": "fa fa-b",
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "B1",
+                "route": "b1.index",
+                "icon": null,
+                "parent_route": "b",
+                "has_children": false
+            }
+        ],
+        "selected": "a1a.index",
+        "nodes": [
+            {
+                "label": "A",
+                "icon": "fa fa-a",
+                "url": null,
+                "active": true,
+                "children": [
+                    {
+                        "label": "A1",
+                        "icon": "",
+                        "url": null,
+                        "active": true,
+                        "children": [
+                            {
+                                "label": "A1a",
+                                "icon": "",
+                                "url": "http://localhost/a1a",
+                                "active": true,
+                                "children": []
+                            },
+                            {
+                                "label": "A1b",
+                                "icon": "",
+                                "url": "http://localhost/a1b",
+                                "active": false,
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "label": "B",
+                "icon": "fa fa-b",
+                "url": null,
+                "active": false,
+                "children": [
+                    {
+                        "label": "B1",
+                        "icon": "",
+                        "url": "http://localhost/b1",
+                        "active": false,
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+}

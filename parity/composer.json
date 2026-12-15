@@ -1,0 +1,15 @@
+{
+    "name": "softlogic-gt/menu-rust-parity",
+    "description": "Runs csgt/menu to record the outputs the Rust port must reproduce.",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "csgt/menu": "9.0.2",
+        "csgt/utils": "10.1.1",
+        "orchestra/testbench": "^11.0"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

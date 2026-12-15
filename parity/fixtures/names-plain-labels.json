@@ -1,0 +1,19 @@
+{
+    "case": "names-plain-labels",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "name": "Reportes 2024 - Año fiscal",
+                "route": "reports.2024.index",
+                "icon": "fa-solid fa-chart-line",
+                "parent_route": null,
+                "has_children": false
+            }
+        ],
+        "selected": "reports.2024.index",
+        "html": "<li class=\"nav-item\"><a href=\"http://localhost/reports/2024\" class=\"nav-link d-flex align-items-baseline gap-2 active\" aria-current=\"page\"><i class=\"nav-icon fa-solid fa-chart-line\"></i><span>Reportes 2024 - Año fiscal</span></a></li>"
+    }
+}

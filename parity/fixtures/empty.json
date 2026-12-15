@@ -1,0 +1,11 @@
+{
+    "case": "empty",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [],
+        "selected": null,
+        "html": ""
+    }
+}

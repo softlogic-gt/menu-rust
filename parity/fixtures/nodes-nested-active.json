@@ -1,0 +1,70 @@
+{
+    "case": "nodes-nested-active",
+    "upstream": "csgt/menu",
+    "version": "v9.0.2",
+    "php": "8.5.13",
+    "output": {
+        "items": [
+            {
+                "name": "Home",
+                "route": "index.index",
+                "icon": "fas fa-home",
+                "parent_route": null,
+                "has_children": false
+            },
+            {
+                "name": "Catalogs",
+                "route": "catalogs",
+                "icon": "fa fa-book",
+                "parent_route": null,
+                "has_children": true
+            },
+            {
+                "name": "Users",
+                "route": "catalogs.users.index",
+                "icon": "fa fa-users",
+                "parent_route": "catalogs",
+                "has_children": false
+            },
+            {
+                "name": "Roles",
+                "route": "catalogs.roles.index",
+                "icon": null,
+                "parent_route": "catalogs",
+                "has_children": false
+            }
+        ],
+        "selected": "catalogs.roles.index",
+        "nodes": [
+            {
+                "label": "Home",
+                "icon": "fas fa-home",
+                "url": "http://localhost/home",
+                "active": false,
+                "children": []
+            },
+            {
+                "label": "Catalogs",
+                "icon": "fa fa-book",
+                "url": null,
+                "active": true,
+                "children": [
+                    {
+                        "label": "Users",
+                        "icon": "fa fa-users",
+                        "url": "http://localhost/catalogs/users",
+                        "active": false,
+                        "children": []
+                    },
+                    {
+                        "label": "Roles",
+                        "icon": "",
+                        "url": "http://localhost/catalogs/roles",
+                        "active": true,
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+}
